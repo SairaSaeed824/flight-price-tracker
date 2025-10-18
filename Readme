@@ -1,0 +1,21 @@
+# Flight Price Tracker
+
+## Project Overview
+A system that tracks ticket prices for different flight routes over time and provides hybrid search by route, airline, and date.
+
+## Technologies Used
+- Python 3.x
+- FastAPI
+- MongoDB
+- rank_bm25 (for search)
+- fuzzywuzzy (for airline matching)
+- JSON dataset (`flights.json`)
+
+## Setup
+1. Install dependencies:
+
+pip install fastapi uvicorn pymongo fuzzywuzzy rank_bm25
+uvicorn app.main:app --reload
+
+## Description
+This project tracks flight ticket prices over time and provides a hybrid search by route, airline, and date. Built with FastAPI and MongoDB, it supports adding, updating, deleting, and searching flights. Hybrid search combines exact, fuzzy, and BM25-based ranking to return the most relevant results. The dataset is stored in `flights.json` and synced with MongoDB. Use the `/flights` endpoints for CRUD operations and `/search` for querying flights with optional parameters like `route`, `airline`, `flight_date`, and `top_k`.

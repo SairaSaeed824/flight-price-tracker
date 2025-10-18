@@ -1,0 +1,132 @@
+[
+  {
+    "route": "ISB-LHR",
+    "airline": "British Airways",
+    "flight_date": "2026-03-05",
+    "tracking_start": "2025-10-18",
+    "interval": "weekly",
+    "price_history": [
+      {
+        "date": "2025-10-18",
+        "price": 550
+      }
+    ]
+  },
+  {
+    "route": "ISB-DXB",
+    "airline": "Emirates",
+    "flight_date": "2026-02-28",
+    "tracking_start": "2025-10-18",
+    "interval": "weekly",
+    "price_history": [
+      {
+        "date": "2025-10-18",
+        "price": 600
+      }
+    ]
+  },
+  {
+    "route": "ISB-JED",
+    "airline": "Saudia",
+    "flight_date": "2026-03-20",
+    "tracking_start": "2025-10-18",
+    "interval": "weekly",
+    "price_history": [
+      {
+        "date": "2025-10-18",
+        "price": 480
+      }
+    ]
+  },
+  {
+    "route": "ISB-BKK",
+    "airline": "Thai Airways",
+    "flight_date": "2026-04-10",
+    "tracking_start": "2025-10-18",
+    "interval": "weekly",
+    "price_history": [
+      {
+        "date": "2025-10-18",
+        "price": 720
+      }
+    ]
+  },
+  {
+    "route": "ISB-KHI",
+    "airline": "PIA",
+    "flight_date": "2026-02-25",
+    "tracking_start": "2025-10-18",
+    "interval": "weekly",
+    "price_history": [
+      {
+        "date": "2025-10-18",
+        "price": 130
+      }
+    ]
+  },
+  {
+    "route": "ISB-JFK",
+    "airline": "Qatar Airways",
+    "flight_date": "2026-05-05",
+    "tracking_start": "2025-10-18",
+    "interval": "15days",
+    "price_history": [
+      {
+        "date": "2025-10-18",
+        "price": 980
+      }
+    ]
+  },
+  {
+    "route": "ISB-DOH",
+    "airline": "Qatar Airways",
+    "flight_date": "2026-03-10",
+    "tracking_start": "2025-10-18",
+    "interval": "weekly",
+    "price_history": [
+      {
+        "date": "2025-10-18",
+        "price": 420
+      }
+    ]
+  },
+  {
+    "route": "ISB-IST",
+    "airline": "Turkish Airlines",
+    "flight_date": "2026-04-05",
+    "tracking_start": "2025-10-18",
+    "interval": "15days",
+    "price_history": [
+      {
+        "date": "2025-10-18",
+        "price": 470
+      }
+    ]
+  },
+  {
+    "route": "ISB-SIN",
+    "airline": "Singapore Airlines",
+    "flight_date": "2026-04-25",
+    "tracking_start": "2025-10-18",
+    "interval": "weekly",
+    "price_history": [
+      {
+        "date": "2025-10-18",
+        "price": 810
+      }
+    ]
+  },
+  {
+    "route": "ISB-BRU",
+    "airline": "Brussels Airlines",
+    "flight_date": "2026-03-30",
+    "tracking_start": "2025-10-18",
+    "interval": "15days",
+    "price_history": [
+      {
+        "date": "2025-10-18",
+        "price": 620
+      }
+    ]
+  }
+]
